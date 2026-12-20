@@ -9,13 +9,14 @@
 
 ### ⚡ Featured: [SpinSAT](https://github.com/seanbearden/SpinSAT)
 
-A SAT solver that doesn't search. SpinSAT maps a Boolean formula onto coupled ODEs, so variables become voltages and memory variables push the system toward a satisfying assignment. It's written in Rust and built on my *Scientific Reports* paper ([Bearden, Pei & Di Ventra, 2020](https://doi.org/10.1038/s41598-020-76666-2)), and it targets the **Experimental Track of the 2026 International SAT Competition**.
+A SAT solver that doesn't search. SpinSAT maps a Boolean formula onto coupled ODEs, so variables become voltages and memory variables push the system toward a satisfying assignment. It's written in Rust and built on my *Scientific Reports* paper ([Bearden, Pei & Di Ventra, 2020](https://doi.org/10.1038/s41598-020-76666-2)), and it targets the **2027 International SAT Competition**. Benchmarks: [dashboard](https://seanbearden.github.io/SpinSAT/).
 
 ### 🛠️ Other things I've built
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**portfolio**](https://github.com/seanbearden/portfolio) | My site, [seanbearden.com](https://seanbearden.com). Self-hosted on Cloud Run with Terraform and a full CI security suite (CodeQL, ZAP, TruffleHog) | React 19 · TypeScript · GCP |
+| [**portfolio**](https://github.com/seanbearden/portfolio) | My site, [seanbearden.com](https://seanbearden.com). Self-hosted on Cloud Run with Terraform and a full CI security suite (CodeQL, ZAP, TruffleHog) | Astro · TypeScript · GCP |
+| [**billiards-ai-coach**](https://github.com/seanbearden/billiards-ai-coach) | Pool stroke analysis from slow-motion phone video: tip height at contact, cue rise, speed ([write-up](https://seanbearden.com/portfolio/pool-stroke-analysis)) | Python · OpenCV · MediaPipe |
 | [**kalshi-analysis**](https://github.com/seanbearden/kalshi-analysis) | Prediction-market research workbench for backtesting and calibration analysis | FastAPI · React · Python |
 | [**resume-chatbot**](https://github.com/seanbearden/resume-chatbot) | "Talk to my resume": a RAG chatbot recruiters can question | LangChain · FAISS · AWS SAM |
 | [**trading-platform**](https://github.com/seanbearden/trading-platform) | Pre-market options reports, orchestrated by AWS Step Functions | Python · Lambda · DynamoDB |
