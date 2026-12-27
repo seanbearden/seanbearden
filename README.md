@@ -18,7 +18,6 @@ A SAT solver that doesn't search. SpinSAT maps a Boolean formula onto coupled OD
 | [**portfolio**](https://github.com/seanbearden/portfolio) | My site, [seanbearden.com](https://seanbearden.com). Self-hosted on Cloud Run with Terraform and a full CI security suite (CodeQL, ZAP, TruffleHog) | Astro · TypeScript · GCP |
 | [**billiards-ai-coach**](https://github.com/seanbearden/billiards-ai-coach) | Pool stroke analysis from slow-motion phone video: tip height at contact, cue rise, speed ([write-up](https://seanbearden.com/portfolio/pool-stroke-analysis)) | Python · OpenCV · MediaPipe |
 | [**resume-chatbot**](https://github.com/seanbearden/resume-chatbot) | "Talk to my resume": a RAG chatbot recruiters can question | LangChain · FAISS · AWS SAM |
-| [**trading-platform**](https://github.com/seanbearden/trading-platform) | Pre-market options reports, orchestrated by AWS Step Functions | Python · Lambda · DynamoDB |
 
 ### 🧰 Toolbox
 
