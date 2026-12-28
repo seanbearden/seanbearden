@@ -16,7 +16,7 @@ A SAT solver that doesn't search. SpinSAT maps a Boolean formula onto coupled OD
 | Project | What it is | Stack |
 |---|---|---|
 | [**portfolio**](https://github.com/seanbearden/portfolio) | My site, [seanbearden.com](https://seanbearden.com). Self-hosted on Cloud Run with Terraform and a full CI security suite (CodeQL, ZAP, TruffleHog) | Astro · TypeScript · GCP |
-| [**avatar-framework**](https://github.com/seanbearden/avatar-framework) | Framework for an autonomous research avatar: the public, generic copy of the AI agent I run ([about it](https://seanbearden.com/avatar)) | Python · LangGraph |
+| [**avatar-framework**](https://github.com/seanbearden/avatar-framework) | The public core of [my AI agent](https://seanbearden.com/avatar): guards for LangChain agents (spending cap, prompt-injection defenses) and a scout that finds and ranks new research | Python · LangGraph |
 | [**billiards-ai-coach**](https://github.com/seanbearden/billiards-ai-coach) | Pool stroke analysis from slow-motion phone video: tip height at contact, cue rise, speed ([write-up](https://seanbearden.com/portfolio/pool-stroke-analysis)) | Python · OpenCV · MediaPipe |
 | [**resume-chatbot**](https://github.com/seanbearden/resume-chatbot) | "Talk to my resume": a RAG chatbot recruiters can question | LangChain · FAISS · AWS SAM |
 
